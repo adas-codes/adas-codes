@@ -1,0 +1,87 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="80" height="1200"
+     viewBox="0 0 80 1200">
+
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4C321A"/>
+      <stop offset=".35" stop-color="#805522"/>
+      <stop offset=".7" stop-color="#D6A45D"/>
+      <stop offset="1" stop-color="#F8D995"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Vertical brass rails -->
+  <path d="M24 20 V1180"
+        stroke="url(#brass)" stroke-width="3" fill="none"/>
+  <path d="M31 20 V1180"
+        stroke="#805522" stroke-width=".8" fill="none"/>
+
+  <!-- Outer edge -->
+  <path d="M10 20 V1180"
+        stroke="#D6A45D" stroke-width="1" opacity=".6"/>
+
+  <!-- Top corner ornament -->
+  <g fill="none" stroke="url(#brass)" stroke-width="2">
+    <path d="M24 20 H65 V65"/>
+    <path d="M31 31 H54 V54"/>
+    <path d="M24 45 L45 24"/>
+  </g>
+
+  <!-- Bottom corner ornament -->
+  <g fill="none" stroke="url(#brass)" stroke-width="2">
+    <path d="M24 1180 H65 V1135"/>
+    <path d="M31 1169 H54 V1146"/>
+    <path d="M24 1155 L45 1176"/>
+  </g>
+
+  <!-- Mechanical side gears -->
+  <g fill="#17120B" stroke="url(#brass)" stroke-width="2">
+    <circle cx="27" cy="180" r="15"/>
+    <circle cx="27" cy="600" r="19"/>
+    <circle cx="27" cy="1020" r="15"/>
+  </g>
+
+  <!-- Gear hubs -->
+  <g fill="#D6A45D" stroke="#F5D58A" stroke-width="1">
+    <circle cx="27" cy="180" r="5"/>
+    <circle cx="27" cy="600" r="7"/>
+    <circle cx="27" cy="1020" r="5"/>
+  </g>
+
+  <!-- Gear spokes -->
+  <g stroke="#B8863B" stroke-width="2">
+    <path d="M27 162 V198 M9 180 H45"/>
+    <path d="M27 577 V623 M4 600 H50"/>
+    <path d="M27 1002 V1038 M9 1020 H45"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#F5D58A" stroke="#805522" stroke-width="1">
+    <circle cx="27" cy="90" r="3"/>
+    <circle cx="27" cy="300" r="3"/>
+    <circle cx="27" cy="420" r="3"/>
+    <circle cx="27" cy="780" r="3"/>
+    <circle cx="27" cy="900" r="3"/>
+    <circle cx="27" cy="1110" r="3"/>
+  </g>
+
+  <!-- Center decorative markers -->
+  <g fill="#D6A45D" stroke="#F5D58A" stroke-width=".8">
+    <path d="M27 390 L34 400 L27 410 L20 400 Z"/>
+    <path d="M27 790 L34 800 L27 810 L20 800 Z"/>
+  </g>
+
+  <!-- Small illuminated detail -->
+  <circle cx="27" cy="600" r="3"
+          fill="#FFD369" filter="url(#glow)"/>
+
+</svg>
