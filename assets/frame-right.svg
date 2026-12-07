@@ -1,7 +1,7 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="80" height="1200"
-     viewBox="0 0 80 1200">
+     width="80" height="3000"
+     viewBox="0 0 80 3000">
 
   <defs>
     <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
@@ -20,69 +20,77 @@
     </filter>
   </defs>
 
-  <!-- Vertical brass rails -->
-  <path d="M56 20 V1180"
+  <!-- Continuous brass rails -->
+  <path d="M56 20 V2980"
         stroke="url(#brass)" stroke-width="3" fill="none"/>
-  <path d="M49 20 V1180"
+  <path d="M49 20 V2980"
         stroke="#805522" stroke-width=".8" fill="none"/>
-
-  <!-- Outer edge -->
-  <path d="M70 20 V1180"
+  <path d="M70 20 V2980"
         stroke="#D6A45D" stroke-width="1" opacity=".6"/>
 
-  <!-- Top corner ornament -->
+  <!-- Top corner -->
   <g fill="none" stroke="url(#brass)" stroke-width="2">
     <path d="M56 20 H15 V65"/>
     <path d="M49 31 H26 V54"/>
     <path d="M56 45 L35 24"/>
   </g>
 
-  <!-- Bottom corner ornament -->
+  <!-- Bottom corner -->
   <g fill="none" stroke="url(#brass)" stroke-width="2">
-    <path d="M56 1180 H15 V1135"/>
-    <path d="M49 1169 H26 V1146"/>
-    <path d="M56 1155 L35 1176"/>
+    <path d="M56 2980 H15 V2935"/>
+    <path d="M49 2969 H26 V2946"/>
+    <path d="M56 2955 L35 2976"/>
   </g>
 
-  <!-- Mechanical side gears -->
+  <!-- Mechanical gear assemblies -->
   <g fill="#17120B" stroke="url(#brass)" stroke-width="2">
     <circle cx="53" cy="180" r="15"/>
-    <circle cx="53" cy="600" r="19"/>
-    <circle cx="53" cy="1020" r="15"/>
+    <circle cx="53" cy="750" r="17"/>
+    <circle cx="53" cy="1500" r="21"/>
+    <circle cx="53" cy="2250" r="17"/>
+    <circle cx="53" cy="2820" r="15"/>
   </g>
 
   <!-- Gear hubs -->
   <g fill="#D6A45D" stroke="#F5D58A" stroke-width="1">
     <circle cx="53" cy="180" r="5"/>
-    <circle cx="53" cy="600" r="7"/>
-    <circle cx="53" cy="1020" r="5"/>
+    <circle cx="53" cy="750" r="5"/>
+    <circle cx="53" cy="1500" r="7"/>
+    <circle cx="53" cy="2250" r="5"/>
+    <circle cx="53" cy="2820" r="5"/>
   </g>
 
-  <!-- Gear spokes -->
+  <!-- Mechanical spokes -->
   <g stroke="#B8863B" stroke-width="2">
     <path d="M53 162 V198 M35 180 H71"/>
-    <path d="M53 577 V623 M30 600 H76"/>
-    <path d="M53 1002 V1038 M35 1020 H71"/>
+    <path d="M53 729 V771 M32 750 H74"/>
+    <path d="M53 1476 V1524 M29 1500 H77"/>
+    <path d="M53 2229 V2271 M32 2250 H74"/>
+    <path d="M53 2802 V2838 M35 2820 H71"/>
+  </g>
+
+  <!-- Decorative diamonds -->
+  <g fill="#D6A45D" stroke="#F5D58A" stroke-width=".8">
+    <path d="M53 400 L60 410 L53 420 L46 410 Z"/>
+    <path d="M53 1100 L60 1110 L53 1120 L46 1110 Z"/>
+    <path d="M53 1900 L60 1910 L53 1920 L46 1910 Z"/>
+    <path d="M53 2600 L60 2610 L53 2620 L46 2610 Z"/>
   </g>
 
   <!-- Rivets -->
   <g fill="#F5D58A" stroke="#805522" stroke-width="1">
     <circle cx="53" cy="90" r="3"/>
-    <circle cx="53" cy="300" r="3"/>
-    <circle cx="53" cy="420" r="3"/>
-    <circle cx="53" cy="780" r="3"/>
-    <circle cx="53" cy="900" r="3"/>
-    <circle cx="53" cy="1110" r="3"/>
+    <circle cx="53" cy="550" r="3"/>
+    <circle cx="53" cy="950" r="3"/>
+    <circle cx="53" cy="1300" r="3"/>
+    <circle cx="53" cy="1750" r="3"/>
+    <circle cx="53" cy="2100" r="3"/>
+    <circle cx="53" cy="2450" r="3"/>
+    <circle cx="53" cy="2900" r="3"/>
   </g>
 
-  <!-- Center decorative markers -->
-  <g fill="#D6A45D" stroke="#F5D58A" stroke-width=".8">
-    <path d="M53 390 L60 400 L53 410 L46 400 Z"/>
-    <path d="M53 790 L60 800 L53 810 L46 800 Z"/>
-  </g>
-
-  <!-- Illuminated center detail -->
-  <circle cx="53" cy="600" r="3"
+  <!-- Central illuminated detail -->
+  <circle cx="53" cy="1500" r="3"
           fill="#FFD369" filter="url(#glow)"/>
 
 </svg>
