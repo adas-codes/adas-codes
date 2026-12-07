@@ -1,0 +1,69 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="100"
+     viewBox="0 0 1200 100">
+
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8D995"/>
+      <stop offset=".35" stop-color="#D6A45D"/>
+      <stop offset=".7" stop-color="#805522"/>
+      <stop offset="1" stop-color="#4C321A"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Main rails -->
+  <path d="M20 66 H535 M665 66 H1180"
+        stroke="url(#brass)" stroke-width="3" fill="none"/>
+  <path d="M20 60 H535 M665 60 H1180"
+        stroke="#B8863B" stroke-width=".8" fill="none"/>
+
+  <!-- Outer corner brackets -->
+  <g fill="none" stroke="url(#brass)" stroke-width="3">
+    <path d="M10 0 V76 Q10 90 24 90 H145"/>
+    <path d="M1190 0 V76 Q1190 90 1176 90 H1055"/>
+    <path d="M20 0 V72 Q20 80 28 80 H130"/>
+    <path d="M1180 0 V72 Q1180 80 1172 80 H1070"/>
+  </g>
+
+  <!-- Corner gears -->
+  <g fill="#17120B" stroke="url(#brass)" stroke-width="2">
+    <circle cx="43" cy="66" r="22"/>
+    <circle cx="1157" cy="66" r="22"/>
+    <circle cx="43" cy="66" r="12"/>
+    <circle cx="1157" cy="66" r="12"/>
+  </g>
+
+  <!-- Gear spokes -->
+  <g stroke="#D6A45D" stroke-width="2">
+    <path d="M43 39 V93 M16 66 H70 M24 47 L62 85 M62 47 L24 85"/>
+    <path d="M1157 39 V93 M1130 66 H1184 M1138 47 L1176 85 M1176 47 L1138 85"/>
+  </g>
+
+  <!-- Central crest -->
+  <g transform="translate(600 65)">
+    <path d="M0 -33 L34 0 L0 33 L-34 0 Z"
+          fill="#24180C" stroke="url(#brass)" stroke-width="2.5"/>
+    <path d="M0 -21 L21 0 L0 21 L-21 0 Z"
+          fill="none" stroke="#D6A45D" stroke-width="1.5"/>
+    <circle r="6" fill="#D6A45D" filter="url(#glow)"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#F5D58A" stroke="#805522" stroke-width="1">
+    <circle cx="90" cy="80" r="3"/>
+    <circle cx="160" cy="66" r="3"/>
+    <circle cx="250" cy="66" r="2"/>
+    <circle cx="950" cy="66" r="2"/>
+    <circle cx="1040" cy="66" r="3"/>
+    <circle cx="1110" cy="80" r="3"/>
+  </g>
+
+</svg>
