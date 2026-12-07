@@ -1,1 +1,81 @@
 
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="48"
+     viewBox="0 0 1200 48">
+
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5D58A"/>
+      <stop offset="45%" stop-color="#B8863B"/>
+      <stop offset="100%" stop-color="#68451F"/>
+    </linearGradient>
+
+    <filter id="glow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Main brass rails -->
+  <path d="M20 24 H535 M665 24 H1180"
+        stroke="url(#brass)" stroke-width="1.5" fill="none"/>
+
+  <!-- Fine highlight -->
+  <path d="M20 22.5 H535 M665 22.5 H1180"
+        stroke="#F5D58A" stroke-width=".4"
+        opacity=".65" fill="none"/>
+
+  <!-- Outer end ornaments -->
+  <g fill="url(#brass)" stroke="#E7B65F"
+     stroke-width=".6">
+    <path d="M8 24 L20 19 L16 24 L20 29 Z"/>
+    <path d="M1192 24 L1180 19 L1184 24 L1180 29 Z"/>
+
+    <path d="M25 24 L31 20 L37 24 L31 28 Z"/>
+    <path d="M1175 24 L1169 20 L1163 24 L1169 28 Z"/>
+  </g>
+
+  <!-- Central mechanical ornament -->
+  <g transform="translate(600 24)"
+     stroke="url(#brass)" fill="none">
+
+    <!-- Outer diamond -->
+    <path d="M0 -17 L19 0 L0 17 L-19 0 Z"
+          stroke-width="1.5"/>
+
+    <!-- Inner diamond -->
+    <path d="M0 -10 L11 0 L0 10 L-11 0 Z"
+          stroke-width="1.2"/>
+
+    <!-- Horizontal and vertical axis -->
+    <path d="M-32 0 H32 M0 -22 V22"
+          stroke-width=".8"/>
+
+    <!-- Four mechanical nodes -->
+    <g fill="#D6A45D" stroke="#F5D58A"
+       stroke-width=".7">
+      <circle cx="0" cy="-17" r="2"/>
+      <circle cx="17" cy="0" r="2"/>
+      <circle cx="0" cy="17" r="2"/>
+      <circle cx="-17" cy="0" r="2"/>
+      <circle cx="0" cy="0" r="3.2"/>
+    </g>
+
+    <!-- Decorative rays -->
+    <path d="M-26 -9 L-21 -5
+             M26 -9 L21 -5
+             M-26 9 L-21 5
+             M26 9 L21 5"
+          stroke-width="1"/>
+  </g>
+
+  <!-- Small illuminated center -->
+  <circle cx="600" cy="24" r="2"
+          fill="#FFD369" filter="url(#glow)"/>
+
+</svg>
+
