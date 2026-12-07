@@ -1,7 +1,7 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="80" height="1200"
-     viewBox="0 0 80 1200">
+     width="80" height="3000"
+     viewBox="0 0 80 3000">
 
   <defs>
     <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
@@ -10,6 +10,7 @@
       <stop offset=".7" stop-color="#D6A45D"/>
       <stop offset="1" stop-color="#F8D995"/>
     </linearGradient>
+
     <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
       <feGaussianBlur stdDeviation="2" result="blur"/>
       <feMerge>
@@ -19,69 +20,77 @@
     </filter>
   </defs>
 
-  <!-- Vertical brass rails -->
-  <path d="M24 20 V1180"
+  <!-- Continuous brass rails -->
+  <path d="M24 20 V2980"
         stroke="url(#brass)" stroke-width="3" fill="none"/>
-  <path d="M31 20 V1180"
+  <path d="M31 20 V2980"
         stroke="#805522" stroke-width=".8" fill="none"/>
-
-  <!-- Outer edge -->
-  <path d="M10 20 V1180"
+  <path d="M10 20 V2980"
         stroke="#D6A45D" stroke-width="1" opacity=".6"/>
 
-  <!-- Top corner ornament -->
+  <!-- Top corner -->
   <g fill="none" stroke="url(#brass)" stroke-width="2">
     <path d="M24 20 H65 V65"/>
     <path d="M31 31 H54 V54"/>
     <path d="M24 45 L45 24"/>
   </g>
 
-  <!-- Bottom corner ornament -->
+  <!-- Bottom corner -->
   <g fill="none" stroke="url(#brass)" stroke-width="2">
-    <path d="M24 1180 H65 V1135"/>
-    <path d="M31 1169 H54 V1146"/>
-    <path d="M24 1155 L45 1176"/>
+    <path d="M24 2980 H65 V2935"/>
+    <path d="M31 2969 H54 V2946"/>
+    <path d="M24 2955 L45 2976"/>
   </g>
 
-  <!-- Mechanical side gears -->
+  <!-- Mechanical gear assemblies -->
   <g fill="#17120B" stroke="url(#brass)" stroke-width="2">
     <circle cx="27" cy="180" r="15"/>
-    <circle cx="27" cy="600" r="19"/>
-    <circle cx="27" cy="1020" r="15"/>
+    <circle cx="27" cy="750" r="17"/>
+    <circle cx="27" cy="1500" r="21"/>
+    <circle cx="27" cy="2250" r="17"/>
+    <circle cx="27" cy="2820" r="15"/>
   </g>
 
   <!-- Gear hubs -->
   <g fill="#D6A45D" stroke="#F5D58A" stroke-width="1">
     <circle cx="27" cy="180" r="5"/>
-    <circle cx="27" cy="600" r="7"/>
-    <circle cx="27" cy="1020" r="5"/>
+    <circle cx="27" cy="750" r="5"/>
+    <circle cx="27" cy="1500" r="7"/>
+    <circle cx="27" cy="2250" r="5"/>
+    <circle cx="27" cy="2820" r="5"/>
   </g>
 
-  <!-- Gear spokes -->
+  <!-- Mechanical spokes -->
   <g stroke="#B8863B" stroke-width="2">
     <path d="M27 162 V198 M9 180 H45"/>
-    <path d="M27 577 V623 M4 600 H50"/>
-    <path d="M27 1002 V1038 M9 1020 H45"/>
+    <path d="M27 729 V771 M6 750 H48"/>
+    <path d="M27 1476 V1524 M3 1500 H51"/>
+    <path d="M27 2229 V2271 M6 2250 H48"/>
+    <path d="M27 2802 V2838 M9 2820 H45"/>
+  </g>
+
+  <!-- Decorative diamonds -->
+  <g fill="#D6A45D" stroke="#F5D58A" stroke-width=".8">
+    <path d="M27 400 L34 410 L27 420 L20 410 Z"/>
+    <path d="M27 1100 L34 1110 L27 1120 L20 1110 Z"/>
+    <path d="M27 1900 L34 1910 L27 1920 L20 1910 Z"/>
+    <path d="M27 2600 L34 2610 L27 2620 L20 2610 Z"/>
   </g>
 
   <!-- Rivets -->
   <g fill="#F5D58A" stroke="#805522" stroke-width="1">
     <circle cx="27" cy="90" r="3"/>
-    <circle cx="27" cy="300" r="3"/>
-    <circle cx="27" cy="420" r="3"/>
-    <circle cx="27" cy="780" r="3"/>
-    <circle cx="27" cy="900" r="3"/>
-    <circle cx="27" cy="1110" r="3"/>
+    <circle cx="27" cy="550" r="3"/>
+    <circle cx="27" cy="950" r="3"/>
+    <circle cx="27" cy="1300" r="3"/>
+    <circle cx="27" cy="1750" r="3"/>
+    <circle cx="27" cy="2100" r="3"/>
+    <circle cx="27" cy="2450" r="3"/>
+    <circle cx="27" cy="2900" r="3"/>
   </g>
 
-  <!-- Center decorative markers -->
-  <g fill="#D6A45D" stroke="#F5D58A" stroke-width=".8">
-    <path d="M27 390 L34 400 L27 410 L20 400 Z"/>
-    <path d="M27 790 L34 800 L27 810 L20 800 Z"/>
-  </g>
-
-  <!-- Small illuminated detail -->
-  <circle cx="27" cy="600" r="3"
+  <!-- Central illuminated detail -->
+  <circle cx="27" cy="1500" r="3"
           fill="#FFD369" filter="url(#glow)"/>
 
 </svg>
