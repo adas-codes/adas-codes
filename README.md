@@ -1,4 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=omnitron&size=17&pause=1000&color=700000&center=true&vCenter=true&width=435&lines=curious+by+nature%2C+engineer+by+experiment.)](https://git.io/typing-svg)
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="Ornamental brass divider"/>
+</p>
+
 ## 🚀 About Me
 
 - 🤖 Exploring Artificial Intelligence, LLMs, and AI-powered applications.
