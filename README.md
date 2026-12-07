@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/frame-top.svg" width="100%" alt="Top brass frame"/>
+</p>
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=omnitron&size=17&pause=1000&color=700000&center=true&vCenter=true&width=435&lines=curious+by+nature%2C+engineer+by+experiment.)](https://git.io/typing-svg)
 
 <p align="center">
@@ -49,3 +52,6 @@ Here are some ideas to get you started:
 <!-- LANG-STATS:START -->
 **Java** (39.6%) · **Jupyter Notebook** (27.9%) · **CSS** (21.4%) · **HTML** (5.8%) · **JavaScript** (5.0%)
 <!-- LANG-STATS:END -->
+<p align="center">
+  <img src="assets/frame-bottom.svg" width="100%" alt="Top brass frame"/>
+</p>
