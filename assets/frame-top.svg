@@ -1,0 +1,75 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="100"
+     viewBox="0 0 1200 100">
+
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8D995"/>
+      <stop offset=".35" stop-color="#D6A45D"/>
+      <stop offset=".7" stop-color="#805522"/>
+      <stop offset="1" stop-color="#4C321A"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Main rails -->
+  <path d="M20 34 H535 M665 34 H1180"
+        stroke="url(#brass)" stroke-width="3" fill="none"/>
+  <path d="M20 40 H535 M665 40 H1180"
+        stroke="#B8863B" stroke-width=".8" fill="none"/>
+
+  <!-- Outer corner brackets -->
+  <g fill="none" stroke="url(#brass)" stroke-width="3">
+    <path d="M10 100 V24 Q10 10 24 10 H145"/>
+    <path d="M1190 100 V24 Q1190 10 1176 10 H1055"/>
+    <path d="M20 100 V28 Q20 20 28 20 H130"/>
+    <path d="M1180 100 V28 Q1180 20 1172 20 H1070"/>
+  </g>
+
+  <!-- Gear-like corner ornaments -->
+  <g fill="#17120B" stroke="url(#brass)" stroke-width="2">
+    <circle cx="43" cy="34" r="22"/>
+    <circle cx="1157" cy="34" r="22"/>
+    <circle cx="43" cy="34" r="12"/>
+    <circle cx="1157" cy="34" r="12"/>
+  </g>
+
+  <!-- Gear spokes -->
+  <g stroke="#D6A45D" stroke-width="2">
+    <path d="M43 7 V61 M16 34 H70 M24 15 L62 53 M62 15 L24 53"/>
+    <path d="M1157 7 V61 M1130 34 H1184 M1138 15 L1176 53 M1176 15 L1138 53"/>
+  </g>
+
+  <!-- Central crest -->
+  <g transform="translate(600 35)">
+    <path d="M0 -33 L34 0 L0 33 L-34 0 Z"
+          fill="#24180C" stroke="url(#brass)" stroke-width="2.5"/>
+    <path d="M0 -21 L21 0 L0 21 L-21 0 Z"
+          fill="none" stroke="#D6A45D" stroke-width="1.5"/>
+    <circle r="6" fill="#D6A45D" filter="url(#glow)"/>
+  </g>
+
+  <!-- Decorative rivets -->
+  <g fill="#F5D58A" stroke="#805522" stroke-width="1">
+    <circle cx="90" cy="20" r="3"/>
+    <circle cx="160" cy="34" r="3"/>
+    <circle cx="250" cy="34" r="2"/>
+    <circle cx="950" cy="34" r="2"/>
+    <circle cx="1040" cy="34" r="3"/>
+    <circle cx="1110" cy="20" r="3"/>
+  </g>
+
+  <!-- Small central rays -->
+  <g stroke="#D6A45D" stroke-width="1">
+    <path d="M540 34 L555 25 L570 34"/>
+    <path d="M660 34 L645 25 L630 34"/>
+  </g>
+
+</svg>
