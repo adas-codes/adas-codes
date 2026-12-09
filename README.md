@@ -51,7 +51,7 @@ Here are some ideas to get you started:
 
 
 <!-- LANG-STATS:START -->
-**Java** (39.6%) · **Jupyter Notebook** (27.9%) · **CSS** (21.4%) · **HTML** (5.8%) · **JavaScript** (5.0%)
+**Java** (31.5%) · **JavaScript** (24.0%) · **Jupyter Notebook** (22.1%) · **CSS** (17.1%) · **HTML** (5.0%)
 <!-- LANG-STATS:END -->
 <p align="center">
   <img src="assets/frame-bottom.svg" width="100%" alt="Top brass frame"/>
