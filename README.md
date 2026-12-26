@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 
-- 🤖 Exploring Artificial Intelligence, LLMs, and AI-powered applications.
+- 🤖 SDET, Exploring Artificial Intelligence, LLMs, and AI-powered applications.
 - ☕ Working with Java and backend development.
 - 🧪 Interested in software testing, automation, and quality engineering.
 - 🛠️ Building projects that combine software engineering and AI.
